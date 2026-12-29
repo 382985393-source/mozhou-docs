@@ -2,6 +2,10 @@
 
 # Mozhou Docs · PDF and Office to Markdown
 
+[Download the portable Windows x64 ZIP](https://github.com/382985393-source/mozhou-docs/releases/latest)
+
+**Portable for Windows x64**　Extract the entire ZIP. Open `Start-EN.cmd` for English or `Start-ZH.cmd` for Simplified Chinese. Python is included. Scans require the matching Windows OCR language pack. The standard package runs the native reader. For optional MarkItDown support, use the source setup below.
+
 [简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [CLI, Python and MCP](#cli-python-and-mcp) · [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
 
 **Convert PDF, Word, Excel, PowerPoint and EPUB files to Markdown in batches.** Drop up to 20 files into a local workspace, switch between Markdown and a formatted preview, and download individual files, a ZIP or one merged document.

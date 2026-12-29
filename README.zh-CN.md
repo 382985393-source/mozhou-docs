@@ -2,6 +2,10 @@
 
 # 墨舟文档 · PDF 与 Office 批量转 Markdown
 
+[下载 Windows x64 免安装包](https://github.com/382985393-source/mozhou-docs/releases/latest)
+
+**Windows x64 免安装版**　完整解压 ZIP，双击 `Start-ZH.cmd` 打开中文工作台，或用 `Start-EN.cmd` 打开英文版。已包含 Python，无需单独安装。扫描件识别需要 Windows OCR 语言包。标准版使用墨舟引擎，可选 MarkItDown 扩展请按下方源码步骤安装。
+
 [English](README.md) · [快速开始](#快速开始) · [命令行与自动化](#命令行与自动化) · [MIT 许可证](LICENSE) · [第三方依赖](THIRD_PARTY.md)
 
 把 PDF、Word、Excel、PPT 和 EPUB 电子书拖进本机工作台，一次最多转换 20 份。可切换 Markdown 编辑与排版预览、调整文档顺序、分开下载或合并导出。
