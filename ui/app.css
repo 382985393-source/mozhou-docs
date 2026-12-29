@@ -1,0 +1,80 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--ink:#1e312c;--sub:#667771;--line:#dfe7e2;--teal:#116856;--deep:#0e5547;--light:#ebf7f0;--ease:cubic-bezier(.23,1,.32,1);font:15px/1.55 "Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);font-synthesis:none}
+body,h1,h2,h3,p{margin:0}
+body{min-width:320px;background:radial-gradient(ellipse at 47% 35%,#eaf5ed44,transparent 68%),#f6f8f5;min-height:100vh}
+button,textarea,input{font:inherit;color:inherit}button{cursor:pointer;background:none;padding:0;border:0;display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:9px;font-size:14px;white-space:nowrap;transition:background-color .15s ease,color .15s ease,transform .16s var(--ease),border-color .15s ease}button:active:not(:disabled){transform:scale(.97)}button:disabled{cursor:default;opacity:.44}
+:focus-visible{outline:3px solid #63bd9e;outline-offset:3px}svg{flex:none}
+.top{border-bottom:1px solid var(--line);background:#fff}
+.bar,.logo,.tools,.privacy,.call,.types,.type,.workspaceTitle,.workspaceTitle>div,.cap,.buttons,.filename,#tabs,.row,.fileActions,footer,#decide{display:flex;align-items:center}
+.bar{width:min(1344px,92%);margin:auto;height:76px;justify-content:space-between}
+.logo{gap:10px;line-height:1}.logo img{width:40px;height:40px}.logo b{font-size:23px;letter-spacing:-.6px;font-weight:700}.logo span{font-size:17px;font-weight:500;letter-spacing:-.4px;color:#52665e}
+.tools{gap:7px}.privacy{font-size:13px;color:var(--teal);gap:6px;margin-right:14px;padding-right:24px;border-right:1px solid var(--line)}.privacy svg{width:15px}
+.sub{padding:7px 10px;color:#50605b;font-size:13px;font-weight:500}.tools .sub{gap:7px}.tools .sub svg{width:17px}
+#welcome{width:min(920px,90%);margin:clamp(52px,8.7vh,108px) auto 0;text-align:center;padding-bottom:58px}
+#welcome h1{font-size:clamp(34px,3.6vw,54px);letter-spacing:-1.5px;line-height:1.25;font-weight:700}h1 strong{color:var(--teal);font-weight:650;letter-spacing:-2.2px}
+.lead{font-size:16px;color:var(--sub);margin:15px 0 36px}
+.target{position:relative;border:1px solid #d8e5dd;border-radius:25px;background:#fff;box-shadow:0 22px 44px -34px #18392b29,0 3px 8px #28392803;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:38px 22px 52px;cursor:pointer;isolation:isolate;min-height:clamp(370px,46vh,465px)}
+.target:before,.target:after{content:"";position:absolute;inset:11px;border-radius:17px;z-index:-1;pointer-events:none}
+.target:before{background:radial-gradient(#e1ede6 1px,transparent 1.25px) center/18px 18px,#fbfdfb}
+.target:after{background:radial-gradient(ellipse 45% 82% at 50% 55%,#fff 40%,#ffffffd9 71%,#fff2 100%);border:1.5px dashed #a8c9ba;transition:border-color .15s ease}
+.art{width:clamp(270px,24vw,340px);max-width:94%;pointer-events:none}
+.target h2{font-size:23px;font-weight:650;margin:12px 0 4px;letter-spacing:-.55px}
+.condition{font-size:13px;color:var(--sub)}
+.call{margin-top:26px;gap:13px;justify-content:center}
+.primary,.outline,.add{font-weight:550;height:40px;padding:0 17px;letter-spacing:.05px}
+.primary{background:var(--teal);color:#fff;box-shadow:0 1px 2px #0620191a,inset 0 1px 0 #ffffff18;border:1px solid #0c5d4c}
+.outline{background:#fff;border:1px solid #d4ded8;box-shadow:0 1px 3px #1c3f3010;color:#32453f}
+.call button{height:48px;font-size:15px;min-width:148px;padding:0 23px;gap:9px;border-radius:11px}
+.call svg{width:19px;height:19px}
+.types{justify-content:center;flex-wrap:wrap;gap:13px 23px;margin:30px auto 0}
+.type{gap:7px;font-size:13px;color:#53665e;font-weight:500}
+.doc{font:700 9px/1.1 "Segoe UI",system-ui,sans-serif;color:#566670;width:26px;height:31px;display:grid;place-items:center;border-radius:5px;background:#e5e9ed;letter-spacing:-.15px;position:relative;flex:none;clip-path:polygon(0 0,73% 0,100% 22%,100% 100%,0 100%);padding-top:4px}
+.doc:before{position:absolute;right:0;top:0;width:27%;height:22%;border-bottom-left-radius:2px;background:currentColor;opacity:.22;content:""}
+.type .doc{width:24px;height:28px;font-size:9px}.doc.pdf{background:#ffe4e0;color:#bf524a}.doc.word{background:#deeaff;color:#3765b7}.doc.excel,.doc.csv,.doc.tsv{background:#daf1e2;color:#2a8051}.doc.powerpoint{background:#ffead9;color:#bc6339}.doc.html,.doc.htm{background:#efe5fe;color:#8753aa}.doc.md{background:#dcefeb;color:#14675c}.doc.json{background:#f8edcd;color:#8a6b16}
+.type .word,.type .excel,.type .powerpoint,.type .json{font-size:13px}
+#workspace{width:min(1344px,93%);margin:30px auto 0;padding-bottom:28px}
+.workspaceTitle{justify-content:space-between;gap:12px;margin-bottom:22px}
+.workspaceTitle>div{gap:15px}.workspaceTitle h1{font-size:26px;letter-spacing:-.65px;line-height:1.3;font-weight:670}
+#stats{font-size:13px;color:var(--teal);background:#e3f2e9;border-radius:16px;padding:3px 12px}
+.desk{display:grid;grid-template-columns:clamp(310px,27vw,373px) minmax(0,1fr);gap:21px;height:clamp(570px,calc(100dvh - 204px),1200px)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 6px #173f2a04;overflow:hidden;display:flex;flex-direction:column}
+.cap{padding:0 21px;min-height:66px;border-bottom:1px solid #e8eee9;justify-content:space-between;gap:12px}
+.cap h2{font-size:17px;font-weight:640}.cap .sub{padding:6px}.sidebar .cap .sub{margin-right:-6px}
+#items{overflow-y:auto;overscroll-behavior:contain;min-height:0;padding:12px 10px}
+.row{border:1px solid transparent;border-radius:11px;margin-bottom:5px;gap:5px;padding:9px;min-height:70px}.row:last-child{margin:0}
+.row.selected{background:#eff8f2;border-color:#bedfcf}
+.pick{min-width:0;flex:1;text-align:left;justify-content:flex-start;gap:11px}
+.pick .doc{width:34px;height:40px;font-size:10px}
+.fileInfo{display:block;min-width:0;overflow:hidden}.fileInfo strong{font-size:14px;font-weight:600;text-overflow:ellipsis;display:block;overflow:hidden;white-space:nowrap}.fileInfo span{display:block;font-size:12px;color:var(--sub);margin-top:4px;overflow:hidden;text-overflow:ellipsis}
+.fileInfo span.done{color:var(--teal)}.error,.fileInfo span.error{color:#ac462d}
+.fileActions{gap:1px}.small{width:23px;height:28px;color:var(--sub);border-radius:6px}.small svg{width:15px}
+.add{margin:0 18px 18px;background:#fbfdfc;border:1px dashed #adccbc;min-height:44px;color:var(--teal)}
+.filename{min-width:0;gap:9px}.filename svg{color:var(--teal)}.filename b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;font-weight:610}.buttons{gap:12px}.buttons button{font-size:13px}.buttons svg,#tabs svg{width:16px}.buttons .outline{height:35px;padding:0 13px}
+#tabs{padding:0 23px;border-bottom:1px solid #e6ede7;height:48px;gap:26px;flex:none}#tabs button{font-size:13px;color:#697a72;height:100%;position:relative}#tabs button[aria-pressed=true]{color:var(--teal);font-weight:600}#tabs button[aria-pressed=true]:after{content:"";position:absolute;height:2px;background:var(--teal);bottom:0;left:0;right:0}#undo{margin-left:auto}
+#note{background:#fff9e9;padding:9px 24px;font-size:12px;color:#866125;max-height:85px;overflow:auto}
+#body{min-height:0;flex:1;position:relative;display:flex;flex-direction:column}
+#status{margin:auto;padding:25px;text-align:center}#status button{margin-top:15px}
+#paper,#editor{flex:1;overflow:auto;width:100%;min-height:0;padding:29px clamp(22px,3.6vw,65px) 45px}
+#editor{resize:none;border:0;outline:none;font:14px/1.85 "Cascadia Mono",Consolas,monospace;tab-size:4;background:#fdfefd;overflow-wrap:anywhere}
+.paper{line-height:1.8;font-size:15px;color:#24332e;overflow-wrap:anywhere}
+.paper h1,.paper h2,.paper h3,.paper h4{margin:1.25em 0 .45em;line-height:1.45;letter-spacing:-.45px}
+.paper h1{font-size:29px}.paper h2{font-size:20px}.paper h3{font-size:17px}
+.paper p,.paper table,.paper pre,.paper blockquote,.paper ul,.paper ol{margin:0 0 16px}
+.paper ul,.paper ol{padding-left:24px}.paper li::marker{color:var(--teal)}
+.paper>:first-child{margin-top:0}.paper table{display:block;overflow:auto;border-collapse:collapse;font-size:14px;white-space:nowrap}
+.paper th,.paper td{padding:8px 16px;border:1px solid #dce6df;min-width:125px;text-align:left}.paper th{background:#edf5f0;font-weight:600}
+.paper blockquote{color:#55675f;padding-left:14px;border-left:3px solid #5db596}
+.paper .ref{color:#116856;text-decoration:underline}.paper pre,.paper code{background:#f2f5f2;border-radius:5px;font:14px/1.6 "Cascadia Mono",Consolas,monospace}.paper code{padding:2px 5px}.paper pre{padding:14px;overflow:auto}.paper hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+footer{justify-content:space-between;min-height:39px;padding:5px 22px;border-top:1px solid var(--line);font-size:12px;color:var(--sub);gap:10px}
+dialog{width:min(94vw,460px);padding:0;border:1px solid var(--line);border-radius:16px;color:var(--ink);box-shadow:0 16px 90px #12392925}dialog::backdrop{background:#14251e66}
+#desc{padding:21px 23px}#desc h3{font-size:14px;font-weight:650;margin:18px 0 5px}#desc h3:first-child{margin-top:0}#desc p{font-size:14px;line-height:1.8;color:#546760;overflow-wrap:anywhere}#decide:not(:empty){padding:0 21px 21px;gap:10px;justify-content:flex-end}
+#toast{position:fixed;z-index:3;left:50%;transform:translateX(-50%);bottom:32px;background:#1c392f;color:#fff;box-shadow:0 4px 22px #162e2330;padding:13px 20px;font-size:14px;border-radius:11px;max-width:91%;width:max-content}
+#overlay{position:fixed;inset:10px;z-index:2;background:#edf9f2f5;border:2px dashed #3a9979;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:26px;pointer-events:none;color:var(--deep);font-weight:650}#overlay svg{width:36px;height:36px}
+@media(hover:hover) and (pointer:fine){.target:hover:after{border-color:#64af97}.primary:hover{background:var(--deep)}.outline:hover,.add:hover,.sub:hover,.small:not(:disabled):hover{background:#eef6f0;color:var(--deep)}.row:not(.selected):hover{background:#f7f9f7}}
+@media(max-height:780px){#welcome{margin-top:40px}.lead{margin:10px 0 26px}.target{min-height:322px;padding:21px 0 36px}.art{width:267px}.call{margin-top:21px}.types{margin-top:26px}}
+@media(max-width:950px){.types{gap:13px 17px}.desk{gap:14px;grid-template-columns:284px minmax(0,1fr)}#workspace{width:95%}.fileActions{gap:0}.small{width:21px}.cap{padding:0 14px}.pick{gap:8px}.pick .doc{width:29px;height:37px}.row{padding:8px}#items{padding:9px 7px}.fileInfo strong{font-size:13px}.buttons{gap:4px}}
+@media(max-width:760px){.bar{height:64px}.logo{gap:7px}.logo img{width:34px;height:34px}.logo b{font-size:21px}.logo span{font-size:15px}.privacy{display:none}#welcome{margin:60px auto 0}.lead{font-size:14px;margin:12px 0 27px}.types{max-width:480px}.workspaceTitle{flex-wrap:wrap;margin-bottom:16px}.workspaceTitle h1{font-size:21px}.workspaceTitle>div{gap:8px}#workspace{width:94%;margin-top:20px}.desk{height:auto;display:flex;flex-direction:column}.cap{min-height:53px}.cap h2{font-size:15px}.row{min-height:57px}.sidebar{max-height:295px}#items{padding:7px 9px}.add{min-height:36px;margin:3px 13px 12px}.document{height:max(470px,72dvh)}.fileActions .small{width:31px;height:34px}.fileActions svg{width:17px}.export button{font-size:13px;height:36px;padding:0 12px}#editor,#paper{padding:20px}.paper h1{font-size:24px}#tabs{padding:0 13px;gap:16px}#tabs button{gap:5px}.buttons button{padding:0 5px;gap:5px}.buttons .outline{padding:0 8px}.filename b{font-size:14px}.filename{gap:6px}footer{font-size:11px;padding:6px 12px}.docTitle .filename svg{display:none}.tools .sub{padding:7px}.tools{gap:0}}
+@media(max-width:540px){.logo span{display:none}#welcome{width:92%;margin-top:64px}#welcome h1{font-size:clamp(26px,7.4vw,35px);letter-spacing:-1px}#welcome h1 strong{letter-spacing:-1.1px}.target{padding:25px 14px 39px;min-height:344px;border-radius:20px}.art{width:min(275px,94%)}.target h2{font-size:19px;margin-top:15px}.call{gap:9px;margin-top:24px}.call button{height:43px;padding:0 14px;font-size:14px;min-width:0}.types{gap:13px 18px;margin-top:23px;padding-inline:9px}.type{font-size:12px;gap:4px}.type .doc{width:20px;height:24px;font-size:8px}.type .word,.type .excel,.type .powerpoint{font-size:11px}.lead{font-size:13px}.condition{font-size:12px}.workspaceTitle>div{width:100%}.export button{flex:1}#tabs button{font-size:12px}#tabs{gap:13px}#undo{padding:0}.buttons .sub svg{display:none}.paper th,.paper td{min-width:85px}.docTitle{gap:6px}#workspace .cap{padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}button:active:not(:disabled){transform:none}}
+

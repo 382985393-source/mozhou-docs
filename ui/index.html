@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨舟文档</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script>
+<link rel="stylesheet" href="/tools.css"><script defer src="/tools.js"></script>
+</head>
+<body>
+<header class="top"><div class="bar">
+<div class="logo"><img src="/mark.svg" alt=""><b id="brand">墨舟文档</b></div>
+<div class="tools"><span class="privacy"><i data-icon="lock"></i><span data-t="privacy"></span></span>
+<button id="settings" class="sub"><i data-icon="spark"></i><span data-t="settings"></span></button>
+<button id="language" class="sub"><i data-icon="globe"></i><span id="langName"></span></button>
+<button id="help" class="sub"><i data-icon="help"></i><span data-t="help"></span></button></div>
+</div></header>
+<input id="files" type="file" multiple hidden>
+<input id="folderFiles" type="file" webkitdirectory multiple hidden>
+<main id="welcome">
+<h1><span data-t="title"></span> <strong>Markdown</strong></h1>
+<p class="lead" data-t="subtitle"></p>
+<div class="target" id="target">
+<img src="/sheets.svg" class="art" alt="">
+<h2 data-t="drop"></h2>
+<p class="condition" data-t="limits"></p>
+<div class="call">
+<button class="primary" id="browse"><i data-icon="folder"></i><span data-t="select"></span></button>
+<button class="outline" id="folderBtn"><i data-icon="stack"></i><span data-t="folder"></span></button>
+<button class="outline" id="linkBtn"><i data-icon="link"></i><span data-t="link"></span></button>
+</div>
+<button class="sub try" id="sample"><i data-icon="sheet"></i><span data-t="sample"></span></button>
+</div>
+<label id="engineBox" hidden><span data-t="engine"></span><select id="engine"><option value="local" data-t="own"></option><option value="pictures" data-t="pictures"></option><option value="compat" id="compat" data-t="compat"></option></select></label>
+<p id="engineNotice" hidden data-t="reviewHidden"></p>
+<div class="types" id="types"></div>
+</main>
+<main id="workspace" hidden>
+<div class="workspaceTitle"><div><h1 data-t="workspace"></h1><span id="stats" aria-live="polite"></span></div>
+<div class="export"><button id="merge" class="outline"><i data-icon="merge"></i><span data-t="merge"></span></button><button class="primary" id="pack"><i data-icon="archive"></i><span data-t="zip"></span></button></div></div>
+<div class="desk">
+<section class="panel sidebar">
+<div class="cap"><h2 data-t="queue"></h2><button id="reset" class="sub" data-t="clear"></button></div>
+<div id="items"></div>
+<button class="add" id="more"><i data-icon="plus"></i><span data-t="add"></span></button>
+<div class="moretools"><button id="moreFolder" class="sub"><i data-icon="stack"></i><span data-t="folder"></span></button><button id="moreUrl" class="sub"><i data-icon="link"></i><span data-t="link"></span></button></div>
+</section>
+<section class="panel document">
+<div class="cap docTitle"><div class="filename"><i data-icon="note"></i><b id="fileName"></b></div><div class="buttons"><button id="copy" class="sub"><i data-icon="copy"></i><span data-t="copy"></span></button><button id="download" class="outline"><i data-icon="download"></i><span data-t="download"></span></button></div></div>
+<div id="tabs"><button id="preview"><i data-icon="eye"></i><span data-t="preview"></span></button><button id="source"><i data-icon="code"></i><span data-t="source"></span></button><button id="ai"><i data-icon="spark"></i><span data-t="ai"></span></button><button id="undo" class="sub"><i data-icon="undo"></i><span data-t="revert"></span></button></div>
+<div id="note" role="status" hidden></div>
+<div id="body"><div id="paper" class="paper"></div><textarea id="editor" spellcheck="false" aria-label="Markdown" hidden></textarea><div id="status" hidden></div></div>
+<footer><span id="counts"></span><span id="dirty"></span></footer>
+</section></div>
+</main>
+<dialog id="dialog" aria-labelledby="dtitle"><div class="cap"><h2 id="dtitle"></h2><button id="close" class="sub" aria-label="Close"><i data-icon="x"></i></button></div><div id="desc"></div><div id="decide"></div></dialog>
+<dialog id="linkDialog" aria-labelledby="linkTitle"><form id="linkForm">
+<div class="cap"><h2 id="linkTitle" data-t="link"></h2><button type="button" class="sub dismiss" aria-label="Close"><i data-icon="x"></i></button></div>
+<div class="fields">
+<label><span data-t="linkLabel"></span><input type="url" id="url" autocomplete="off" maxlength="2048" placeholder="https://" required></label>
+<p data-t="linkHint"></p><p role="alert" id="linkError" class="error"></p>
+<button class="primary" id="getUrl" type="submit" data-t="get"></button>
+</div></form></dialog>
+<dialog id="assistant" aria-labelledby="aiTitle">
+<div class="cap"><h2 id="aiTitle" data-t="ai"></h2><button type="button" class="sub dismiss" aria-label="Close"><i data-icon="x"></i></button></div>
+<div class="fields">
+<details id="setup"><summary data-t="settings"></summary>
+<label><span data-t="base"></span><input id="base" maxlength="2048" autocomplete="off" spellcheck="false" placeholder="https://…/v1"></label>
+<label><span data-t="model"></span><input id="model" maxlength="200" autocomplete="off" spellcheck="false"></label>
+<label><span data-t="key"></span><input id="secret" type="password" maxlength="4096" autocomplete="new-password" spellcheck="false"></label>
+<p data-t="temp"></p><div class="actions"><button class="outline" id="forget" data-t="forget"></button><button class="primary" id="remember" data-t="session"></button></div></details>
+<section id="promptPanel">
+<div class="pair"><label><span data-t="task"></span><select id="task"></select></label>
+<label><span data-t="scope"></span><select id="scope"><option value="one" data-t="one"></option><option value="batch" data-t="all"></option></select></label></div>
+<textarea hidden id="custom" maxlength="3000" rows="3" aria-label="Prompt"></textarea>
+<p id="scopeNote"></p>
+<div class="actions"><span id="progress" role="status"></span><button class="outline" id="stop" hidden data-t="stop"></button><button class="primary" id="ask" data-t="ask"></button></div>
+</section>
+<p id="aiError" class="error" role="alert"></p>
+<div hidden id="output"><select id="results" aria-label="Results"></select><textarea id="answer" spellcheck="false" rows="7" aria-label="AI"></textarea>
+<div class="actions"><button id="apply" class="outline" data-t="apply"></button><button id="saveAnswer" class="primary" data-t="resultSave"></button></div></div>
+</div></dialog>
+<div id="overlay" hidden><i data-icon="folder"></i><span data-t="release"></span></div>
+<div id="toast" role="status" hidden></div>
+</body></html>

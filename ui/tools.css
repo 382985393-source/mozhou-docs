@@ -1,0 +1,57 @@
+button.try{margin-top:12px;color:var(--teal);font-size:13px}
+#engineBox{display:inline-flex;gap:10px;align-items:center;margin:17px auto 0;color:var(--sub);font-size:13px}
+#engineBox select{border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;padding:6px}
+#engineNotice{margin-top:6px;font-size:13px;color:#895217}
+#welcome{margin-top:clamp(23px,5vh,80px);padding-bottom:24px}
+#types{margin-top:18px}
+@media(max-height:800px){#welcome{margin-top:22px}.target .art{width:221px}#target{padding-top:15px}.target h2{margin-top:4px}.lead{margin-bottom:18px}}
+#target .call{flex-wrap:wrap;justify-content:center}
+#target .call button{padding:0 20px}
+#target{padding-bottom:28px}
+#tabs #ai,#settings{color:var(--teal);font-weight:600}
+#tabs #ai{margin-left:auto}
+#tabs #undo{margin-left:0}
+.moretools,.pair,.actions{display:flex;align-items:center;gap:12px}
+.moretools{justify-content:center;padding:0 10px 12px}
+.moretools button{font-size:13px;flex:1}
+#assistant{width:min(580px,94vw);max-height:92dvh}
+dialog .cap{position:sticky;top:0;background:white;z-index:2}
+.fields{padding:20px 24px 24px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.fields label{display:grid;gap:5px;font-size:14px;font-weight:600;flex:1;min-width:0}
+.fields summary{cursor:pointer;font-weight:600;color:var(--teal);font-size:14px}
+.fields details{border:1px solid var(--line);border-radius:12px;padding:12px 15px}
+.fields details label,.fields details p,.fields details .actions{margin-top:11px}
+.fields input,.fields select,.fields textarea{font:400 14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;background:white;color:var(--ink);border:1px solid #cddbd4;border-radius:8px;padding:9px;width:100%;min-width:0}
+.fields textarea{resize:vertical;margin-top:10px}
+.fields p,.fields #progress{font-size:13px;color:var(--sub);overflow-wrap:anywhere;white-space:pre-line}
+.fields p:empty{display:none}
+.fields p.error{color:#af4027}
+#scopeNote{margin:12px 0}
+.actions{justify-content:flex-end;flex-wrap:wrap}
+.actions #progress{margin-right:auto}
+#output .actions{margin-top:10px}
+#assistant .primary,#assistant .outline{min-height:38px}
+#settings svg{width:16px}
+@media(max-width:850px){.privacy{display:none}.logo b{white-space:nowrap}.tools{gap:2px}}
+@media(max-width:610px){
+ #welcome{margin-top:32px}
+ .logo b{font-size:18px}
+ .logo img{width:30px;height:30px}
+ .bar{width:95%}
+ .tools button{font-size:13px;padding:0 5px;gap:4px}
+ .tools button svg{display:none}
+ #target .call{gap:7px;width:94%}
+ #target .call button{font-size:13px;min-width:auto;padding:0 10px;min-height:42px;gap:4px}
+ #target .call svg{display:none}
+ #target{padding-bottom:18px}
+ #tabs{gap:12px;padding:0 12px}
+ #tabs button{font-size:12px}
+ #tabs button svg{display:none}
+ .moretools{padding:0 10px 6px}
+ .fields{padding:14px}
+ .fields input,.fields select,.fields textarea{font-size:16px}
+ .pair{gap:8px}
+ .actions{gap:6px}
+ .actions button{font-size:13px;padding:0 12px}
+}
+@media(max-width:400px){.logo{gap:4px}.logo b{font-size:16px}.logo img{width:26px;height:26px}.tools button{font-size:12px;padding:0 4px}#tabs{gap:8px}#tabs button{font-size:11px}}
