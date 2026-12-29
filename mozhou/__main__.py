@@ -25,7 +25,8 @@ def main():
             obj = {"error":"invalid"}
         sys.stdout.buffer.write(json.dumps(obj, ensure_ascii=False).encode("utf8"))
         return 0
-    parser = argparse.ArgumentParser(prog="mozhou", description="Convert local documents to Markdown")
+    parser = argparse.ArgumentParser(prog="mozhou", description="Convert local documents to Markdown",
+                                     epilog="墨舟文档 / Mozhou Docs · © 2026 Mozhou contributors · 社区许可 1.0 / Community License 1.0")
     parser.add_argument("files", nargs="*", type=Path)
     parser.add_argument("--open", action="store_true", help="Open the browser and exit after 30 idle minutes")
     parser.add_argument("--port", type=int, default=18756)

@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const words={
+ credit:['墨舟文档 · © 2026 Mozhou contributors · 社区许可 1.0','© 2026 Mozhou contributors · Community License 1.0'],
  pictures:['墨舟 + Office 图片识别','Mozhou + Office OCR'],mediaSkip:['部分图片未识别到文字或超过 30 张。','No text in some images or the 30-image limit was reached.'],
  engine:['转换引擎','Reader'],own:['墨舟 · 本机','Mozhou · Local'],compat:['MarkItDown · 本机','MarkItDown · Local'],notInstalled:['未安装扩展组件。','Optional component missing.'],
  settings:['AI 设置','AI setup'],ai:['AI 助手','AI tools'],folder:['文件夹','Folder'],link:['导入链接','Import URL'],

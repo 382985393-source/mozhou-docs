@@ -1,5 +1,5 @@
 """Mozhou Docs. Local document conversion with explicit online actions."""
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 
 def convert(source, extension="", lang="zh", engine="local"):

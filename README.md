@@ -6,7 +6,7 @@
 
 **Portable for Windows x64**　Extract the entire ZIP. Open `Start-EN.cmd` for English or `Start-ZH.cmd` for Simplified Chinese. Python is included. Scans require the matching Windows OCR language pack. The standard package runs the native reader. For optional MarkItDown support, use the source setup below.
 
-[简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [CLI, Python and MCP](#cli-python-and-mcp) · [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+[简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [CLI, Python and MCP](#cli-python-and-mcp) · [Release notes](CHANGELOG.md) · [Third-party notices](THIRD_PARTY.md)
 
 **Convert PDF, Word, Excel, PowerPoint and EPUB files to Markdown in batches.** Drop up to 20 files into a local workspace, switch between Markdown and a formatted preview, and download individual files, a ZIP or one merged document.
 
@@ -18,6 +18,14 @@
 | Recover text from pictures in Office files | Choose **Mozhou + Office OCR** before importing. |
 | Process a folder with an AI assistant | Run the included MCP server with access to a folder you choose. |
 | Compare extraction results | Select either the native converter or the optional MarkItDown reader before importing. |
+
+## License and attribution
+
+**v0.2.1 · Source available** · [Community License 1.0](LICENSE) · [Attribution and prior MIT notice](NOTICE.md)
+
+Personal use, learning, modification, internal business use and free sharing are free of charge. Paid resale, rebranding for sale, bundling with a paid product and paid SaaS require a separate written commercial license. Optional official services may cost extra. Use this repository’s Issues to request a private contact channel. Do not post sensitive information.
+
+See AI setup or --help for attribution. Modified versions must retain the original name, visible copyright credit, license and notices, describe changes and be labeled unofficial. Do not impersonate the project or misuse its name or logo. Prior MIT grants and third-party terms remain unchanged.
 
 ## Quick start
 
