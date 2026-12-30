@@ -1,14 +1,24 @@
-<p align="center"><img src="ui/mark.svg" width="72" alt="墨舟文档"></p>
+# 墨舟文档 · 把 PDF 和 Office 文件合成一份 Markdown
 
-# 墨舟文档 · PDF 与 Office 批量转 Markdown
+[English](README.md) · [版本记录](CHANGELOG.md) · [社区许可 1.0](LICENSE) · [第三方依赖](THIRD_PARTY.md)
 
-[下载 Windows x64 免安装包](https://github.com/382985393-source/mozhou-docs/releases/latest)
+把 PDF、Word、Excel 一起拖进墨舟文档，预览并调整顺序。可以合成一份 Markdown，也可以把各份文档打包为 ZIP。
 
-**Windows x64 免安装版**　完整解压 ZIP，双击 `Start-ZH.cmd` 打开中文工作台，或用 `Start-EN.cmd` 打开英文版。已包含 Python，无需单独安装。扫描件识别需要 Windows OCR 语言包。标准版使用墨舟引擎，可选 MarkItDown 扩展请按下方源码步骤安装。
+**本机批量转换**　每批最多 20 份，单份不超过 25 MiB。扫描件识别需要对应的 Windows OCR 语言包。
 
-[English](README.md) · [快速开始](#快速开始) · [命令行与自动化](#命令行与自动化) · [版本记录](CHANGELOG.md) · [第三方依赖](THIRD_PARTY.md)
+[下载 Windows x64 免安装版 v0.2.1](https://github.com/382985393-source/mozhou-docs/releases/tag/v0.2.1) · [从源码运行](#快速开始) · [命令行与自动化](#命令行与自动化)
 
-把 PDF、Word、Excel、PPT 和 EPUB 电子书拖进本机工作台，一次最多转换 20 份。可切换 Markdown 编辑与排版预览、调整文档顺序、分开下载或合并导出。
+![墨舟文档批量转换 PDF、Word 和 Excel，调整顺序后下载合并的 Markdown](https://raw.githubusercontent.com/382985393-source/mozhou-docs/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/mozhou-docs-zh.gif)
+
+[查看静态图](https://github.com/382985393-source/mozhou-docs/blob/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/cover-zh.png) · *用 Windows 免安装版 v0.2.1 转换三份示例文件。画面选自实际操作，合并结果展示节选。*
+
+## 使用免安装版
+
+1. 解压完整的 Windows ZIP 包。包内已含 Python。
+2. 双击 `Start-ZH.cmd` 打开中文界面，或用 `Start-EN.cmd` 打开英文界面。
+3. 选择文件，检查预览，按需调整顺序，再点「合并下载」或「打包下载」。
+
+也支持 PPT 和 EPUB。标准版使用墨舟引擎，可选 MarkItDown 扩展见下方源码安装说明。
 
 | 使用场景 | 操作 |
 | --- | --- |
@@ -16,14 +26,6 @@
 | 提取 Office 内嵌图片的文字 | 导入前选择“墨舟 + Office 图片识别” |
 | 让 AI 助手读取指定文件夹 | 启动内置 MCP 服务，只开放选定目录 |
 | 尝试另一种转换效果 | 导入前切换墨舟或可选的 MarkItDown 引擎 |
-
-## 许可与署名
-
-**v0.2.1 · 源码可见**　[社区许可 1.0](LICENSE) · [版权与历史 MIT 声明](NOTICE.md)
-
-个人使用、学习、修改、企业内部自用和免费分享均免费。收费转售、换皮销售、随收费产品打包或提供付费 SaaS 须事先取得书面商业授权。官方增值服务可单独收费。请在本仓库 Issues 索取私下联系方式，勿公开敏感信息。
-
-请在「AI 设置」或命令行 --help查看署名。修改版须保留原项目名、可见版权署名、许可及声明，说明修改并标注非官方，不得冒用名称或 Logo。既有 MIT 授权与第三方条款不变。
 
 ## 快速开始
 
@@ -89,3 +91,11 @@ MCP 使用标准输入输出，只读取指定目录内的相对文件名。增�
 在已激活的环境中运行 `python -B -m unittest discover -s tests` 可以执行测试。反馈转换问题时，请附上文件格式、操作系统和已移除私人信息的最小示例。
 
 如果墨舟文档帮你节省了时间，欢迎在仓库右上角点 **Star**。
+
+## 许可与署名
+
+**v0.2.1 · 源码可见**　[社区许可 1.0](LICENSE) · [版权与历史 MIT 声明](NOTICE.md)
+
+个人使用、学习、修改、企业内部自用和免费分享均免费。收费转售、换皮销售、随收费产品打包或提供付费 SaaS 须事先取得书面商业授权。官方增值服务可单独收费。请在本仓库 Issues 索取私下联系方式，勿公开敏感信息。
+
+请在「AI 设置」或命令行 `--help` 查看署名。修改版须保留原项目名、可见版权署名、许可及声明，说明修改并标注非官方，不得冒用名称或 Logo。既有 MIT 授权与第三方条款不变。

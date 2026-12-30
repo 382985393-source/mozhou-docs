@@ -1,16 +1,24 @@
-<p align="center"><img src="ui/mark.svg" width="72" alt="Mozhou Docs"></p>
-
 # Mozhou Docs · PDF and Office to Markdown
 
-[Download the portable Windows x64 ZIP](https://github.com/382985393-source/mozhou-docs/releases/latest)
+[墨舟文档 · 中文使用说明](README.zh-CN.md) · [Changes](CHANGELOG.md) · [Community License 1.0](LICENSE) · [Third-party notices](THIRD_PARTY.md)
 
-**Portable for Windows x64**　Extract the entire ZIP. Open `Start-EN.cmd` for English or `Start-ZH.cmd` for Simplified Chinese. Python is included. Scans require the matching Windows OCR language pack. The standard package runs the native reader. For optional MarkItDown support, use the source setup below.
+Batch convert PDF, Word and Excel files in Mozhou Docs. Preview and reorder them, then save one Markdown file or a ZIP of separate documents.
 
-[简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [CLI, Python and MCP](#cli-python-and-mcp) · [Release notes](CHANGELOG.md) · [Third-party notices](THIRD_PARTY.md)
+**Local batch conversion.** Up to 20 files at a time, 25 MiB each. Scanned pages require the matching Windows OCR language pack.
 
-**Convert PDF, Word, Excel, PowerPoint and EPUB files to Markdown in batches.** Drop up to 20 files into a local workspace, switch between Markdown and a formatted preview, and download individual files, a ZIP or one merged document.
+[Get the portable Windows x64 build · v0.2.1](https://github.com/382985393-source/mozhou-docs/releases/tag/v0.2.1) · [Run from source](#quick-start) · [CLI, Python and MCP](#cli-python-and-mcp)
 
-**墨舟文档** · 批量将 PDF、Word、Excel、PPT 和电子书转为 Markdown，支持 Windows 本机 OCR、编辑预览和合并导出。[查看中文使用说明](README.zh-CN.md)
+![Mozhou Docs converts a PDF, Word document and Excel workbook, then merges the reordered results](https://raw.githubusercontent.com/382985393-source/mozhou-docs/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/mozhou-docs-en.gif)
+
+[View the still image](https://github.com/382985393-source/mozhou-docs/blob/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/cover-en.png) · *Three sample files converted with the Windows v0.2.1 portable build. The animation shows selected steps and an excerpt of the merged file.*
+
+## Use the portable build
+
+1. Extract the entire Windows ZIP. Python is included.
+2. Run `Start-EN.cmd` for English or `Start-ZH.cmd` for Simplified Chinese.
+3. Select files, review the preview and adjust the order. Choose **Merge into one** or **Save ZIP**.
+
+PowerPoint and EPUB are supported too. The portable build uses the native reader. For optional MarkItDown support, follow the source setup below.
 
 | Task | How to do it |
 | --- | --- |
@@ -18,14 +26,6 @@
 | Recover text from pictures in Office files | Choose **Mozhou + Office OCR** before importing. |
 | Process a folder with an AI assistant | Run the included MCP server with access to a folder you choose. |
 | Compare extraction results | Select either the native converter or the optional MarkItDown reader before importing. |
-
-## License and attribution
-
-**v0.2.1 · Source available** · [Community License 1.0](LICENSE) · [Attribution and prior MIT notice](NOTICE.md)
-
-Personal use, learning, modification, internal business use and free sharing are free of charge. Paid resale, rebranding for sale, bundling with a paid product and paid SaaS require a separate written commercial license. Optional official services may cost extra. Use this repository’s Issues to request a private contact channel. Do not post sensitive information.
-
-See AI setup or --help for attribution. Modified versions must retain the original name, visible copyright credit, license and notices, describe changes and be labeled unofficial. Do not impersonate the project or misuse its name or logo. Prior MIT grants and third-party terms remain unchanged.
 
 ## Quick start
 
@@ -90,3 +90,11 @@ The compatibility build includes advanced.cmd for the [official CLI](https://git
 To run the tests, use `python -B -m unittest discover -s tests`. When reporting a conversion issue, include the file type, operating system and a small example with private data removed.
 
 If Mozhou Docs saved you time, consider giving this repository a **Star** on GitHub.
+
+## License and attribution
+
+**v0.2.1 · Source available** · [Community License 1.0](LICENSE) · [Attribution and prior MIT notice](NOTICE.md)
+
+Personal use, learning, modification, internal business use and free sharing are free of charge. Paid resale, rebranding for sale, bundling with a paid product and paid SaaS require a separate written commercial license. Optional official services may cost extra. Use this repository’s Issues to request a private contact channel. Do not post sensitive information.
+
+See AI setup or --help for attribution. Modified versions must retain the original name, visible copyright credit, license and notices, describe changes and be labeled unofficial. Do not impersonate the project or misuse its name or logo. Prior MIT grants and third-party terms remain unchanged.
