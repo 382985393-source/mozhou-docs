@@ -1,8 +1,10 @@
-# 墨舟文档 · 把 PDF 和 Office 文件合成一份 Markdown
+# 墨舟文档 Mozhou Docs · 在 Windows 本机批量把 PDF 和 Office 转成 Markdown
 
 [English](README.md) · [版本记录](CHANGELOG.md) · [社区许可 1.0](LICENSE) · [第三方依赖](THIRD_PARTY.md)
 
-把 PDF、Word、Excel 一起拖进墨舟文档，预览并调整顺序。可以合成一份 Markdown，也可以把各份文档打包为 ZIP。
+## 怎样把 PDF、Word 和 Excel 合并成一个 Markdown 文件？
+
+用墨舟文档的 Windows 免安装版，把 PDF 报告、DOCX 正文和 XLSX 附表一起拖入，预览后排好顺序，点「合并下载」。如果每份原稿都要单独交付，选「打包下载」即可得到 ZIP。
 
 **本机批量转换**　每批最多 20 份，单份不超过 25 MiB。扫描件识别需要对应的 Windows OCR 语言包。
 
@@ -11,6 +13,14 @@
 ![墨舟文档批量转换 PDF、Word 和 Excel，调整顺序后下载合并的 Markdown](https://raw.githubusercontent.com/382985393-source/mozhou-docs/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/mozhou-docs-zh.gif)
 
 [查看静态图](https://github.com/382985393-source/mozhou-docs/blob/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/cover-zh.png) · *用 Windows 免安装版 v0.2.1 转换三份示例文件。画面选自实际操作，合并结果展示节选。*
+
+### 扫描版 PDF 为什么只识别了部分页面？
+
+墨舟文档 v0.2.1 使用 Windows 本机 OCR。先安装与原稿语言匹配的识别语言包。自动识别只处理 PDF 前 30 页中没有文字层的页面。
+
+### 普通转换必须把文件交给 AI 吗？
+
+不需要。基本文件转换在本机完成。导入链接会访问目标网站。使用可选的 AI 摘要或图片描述时，先核对接收服务和将要发送的内容。
 
 ## 使用免安装版
 

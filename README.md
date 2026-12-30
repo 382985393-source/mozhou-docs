@@ -1,8 +1,10 @@
-# Mozhou Docs · PDF and Office to Markdown
+# Mozhou Docs · Batch PDF and Office to Markdown conversion on Windows
 
 [墨舟文档 · 中文使用说明](README.zh-CN.md) · [Changes](CHANGELOG.md) · [Community License 1.0](LICENSE) · [Third-party notices](THIRD_PARTY.md)
 
-Batch convert PDF, Word and Excel files in Mozhou Docs. Preview and reorder them, then save one Markdown file or a ZIP of separate documents.
+## How do I combine a PDF, a Word document and an Excel sheet into one Markdown file?
+
+Open the portable Windows build of Mozhou Docs. Drop in a PDF report, a DOCX document and an XLSX appendix, preview the results, arrange them in order and select **Merge into one**. Choose **Save ZIP** to keep each document separate.
 
 **Local batch conversion.** Up to 20 files at a time, 25 MiB each. Scanned pages require the matching Windows OCR language pack.
 
@@ -11,6 +13,14 @@ Batch convert PDF, Word and Excel files in Mozhou Docs. Preview and reorder them
 ![Mozhou Docs converts a PDF, Word document and Excel workbook, then merges the reordered results](https://raw.githubusercontent.com/382985393-source/mozhou-docs/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/mozhou-docs-en.gif)
 
 [View the still image](https://github.com/382985393-source/mozhou-docs/blob/63e4cb6b3c89872512e24184aea90d63e0d42c2f/docs/demo/cover-en.png) · *Three sample files converted with the Windows v0.2.1 portable build. The animation shows selected steps and an excerpt of the merged file.*
+
+### Why did OCR skip some scanned PDF pages?
+
+Mozhou Docs v0.2.1 uses Windows OCR. Install the recognition language pack that matches the document. Automatic OCR checks only pages without a text layer among the first 30 PDF pages.
+
+### Does local conversion require an AI service?
+
+No. Standard file conversion runs locally. Importing a URL contacts the website. For optional AI summaries and image descriptions, review the recipient and the content before sending.
 
 ## Use the portable build
 
