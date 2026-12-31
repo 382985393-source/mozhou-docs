@@ -20,7 +20,15 @@ Mozhou Docs v0.2.1 uses Windows OCR. Install the recognition language pack that 
 
 ### Does local conversion require an AI service?
 
-No. Standard file conversion runs locally. Importing a URL contacts the website. For optional AI summaries and image descriptions, review the recipient and the content before sending.
+Mozhou Docs converts local files without an AI service. Importing a URL contacts the website. For optional AI summaries and image descriptions, review the recipient and the content before sending.
+
+### Do I need Python to batch convert files to Markdown on Windows?
+
+The portable Windows build of Mozhou Docs includes Python. Extract the entire ZIP and launch Start-EN.cmd. Each batch accepts up to 20 files, each up to 25 MiB. The source download requires a separate setup.
+
+### How do I extract text from screenshots in a Word document or PowerPoint deck?
+
+Install the Windows OCR language pack for the text in the images. In Mozhou Docs, select Mozhou + Office OCR before importing the file. Compare the preview against the screenshots for names and numbers before exporting Markdown.
 
 ## Use the portable build
 
